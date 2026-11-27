@@ -33,17 +33,6 @@ Gosto de entender como as coisas funcionam por baixo dos panos e de transformar 
 
 ---
 
-## 📊 Estatísticas
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mustbe-raphael&show_icons=true&hide_border=true&theme=tokyonight&locale=pt-br" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mustbe-raphael&layout=compact&hide=javascript,html,css&hide_border=true&theme=tokyonight&locale=pt-br" />
-
-</div>
-
----
-
 <div align="center">
 
 💡 *"Primeiro, resolva o problema. Depois, escreva o código."* — John Johnson
